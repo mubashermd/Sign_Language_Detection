@@ -1,0 +1,7 @@
+streamlit
+mediapipe
+opencv-python
+av
+streamlit-webrtc
+numpy
+pyttsx3
